@@ -1,9 +1,11 @@
 {
   "mcpServers": {
-    "it-navi": {
+    "it-navi-status": {
       "type": "http",
       "url": "https://mcp.it-navi.com/mcp",
-      "headers": { "Authorization": "Bearer ${IT_NAVI_API_KEY}" }
+      "headers": {
+        "Authorization": "Bearer ${IT_NAVI_API_KEY}"
+      }
     }
   }
 }
