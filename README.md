@@ -1,4 +1,4 @@
-# SaaS・クラウドの障害情報の MCP サーバー（it-navi Status Board）
+# SaaS・クラウドの障害情報の MCP サーバー（it-navi SaaS障害速報）
 
 AI アシスタントから、AWS・Slack・GitHub などの SaaS・クラウドの障害情報を検索できる、読み取り専用のリモート MCP サーバーです。国内のサービスにも対応しています。会員登録（無料）だけで利用できます。
 
@@ -15,7 +15,7 @@ AI アシスタントから、AWS・Slack・GitHub などの SaaS・クラウド
 
 ## 始め方
 
-1. [EOL Manager に会員登録](https://eolmanager.it-navi.com/login/)（無料）をして、ログインします。
+1. [EOLチェッカーに会員登録](https://eolmanager.it-navi.com/login/)（無料）をして、ログインします。
 2. [アカウントのページ](https://eolmanager.it-navi.com/account/#mcp)の「MCP サーバ」で、API キーを発行します。キーは、発行した直後の1回だけ表示します。
 3. 利用する AI アシスタントに、接続先と API キーを設定します。
 
@@ -65,8 +65,8 @@ API キーを、リポジトリや Issue に書き込まないでください。
 
 ## 料金と回数
 
-- 会員登録だけで、1日300回まで無料で利用できます。
-- [Status Board の Team](https://status.it-navi.com/plan/) では、1日3,000回まで利用できます。
+- 会員登録だけで、お試し用に1日5回まで無料で利用できます。
+- [SaaS障害速報の Pro と Team](https://status.it-navi.com/plan/) では、回数の制限なく利用できます。
 
 ## データの取得元
 
@@ -78,7 +78,7 @@ API キーを、リポジトリや Issue に書き込まないでください。
 
 - [it-navi-eol-mcp](https://github.com/it-navi-jp/it-navi-eol-mcp): 製品のサポート終了日（EOL）と CVE（`https://mcp.it-navi.com/eol`。PRO・組織）
 
-API キーと1日の回数は共通です。両方を利用するときは、2つとも設定します。
+API キーは共通です。両方を利用するときは、2つとも設定します。
 
 ## 関連するページ
 
@@ -95,6 +95,6 @@ A read-only remote MCP server for SaaS and cloud incident status, including Japa
 - **Endpoint**: `https://mcp.it-navi.com/mcp` (Streamable HTTP)
 - **Authentication**: send `Authorization: Bearer <API key>`. Create a free account, then issue a key on the [account page](https://eolmanager.it-navi.com/account/#mcp). OAuth is not supported.
 - **Tools**: `status_current`, `status_incidents` (up to 90 days), `status_list_services`
-- **Price**: free with an account, up to 300 calls per day
+- **Price**: free trial quota of 5 calls per day with an account. Pro and Team: no daily limit
 - **Language**: tool descriptions and most text values are in Japanese.
 - **Support**: open an issue or email contact@it-navi.com
