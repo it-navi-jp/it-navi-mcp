@@ -24,6 +24,7 @@ AI アシスタントから、AWS・Slack・GitHub などの SaaS・クラウド
 | 接続先 | `https://mcp.it-navi.com/mcp` |
 | 通信方式 | Streamable HTTP |
 | 認証 | `Authorization: Bearer <API キー>` |
+| 対応する MCP の仕様 | 2025-06-18・2025-03-26・2024-11-05 |
 
 リクエストのヘッダー（Authorization）を設定できる MCP クライアントで利用できます。OAuth だけに対応するクライアントでは利用できません。
 
@@ -66,7 +67,8 @@ API キーを、リポジトリや Issue に書き込まないでください。
 ## 料金と回数
 
 - 会員登録だけで、お試し用に1日5回まで無料で利用できます。
-- [SaaS障害速報の Pro と Team](https://status.it-navi.com/plan/) では、回数の制限なく利用できます。
+- [SaaS障害速報の Pro と Team](https://status.it-navi.com/plan/) では、回数の制限なく利用できます。EOLチェッカーの PRO と、契約が有効な組織に参加している会員も同じです。Starter の回数は無料と同じです。
+- 回数は、2つの MCP サーバーの合計で数え、日本時間の0時に戻ります。ツールの呼び出しだけを数え、接続とツールの一覧の取得は数えません。
 
 ## データの取得元
 
@@ -95,6 +97,7 @@ A read-only remote MCP server for SaaS and cloud incident status, including Japa
 - **Endpoint**: `https://mcp.it-navi.com/mcp` (Streamable HTTP)
 - **Authentication**: send `Authorization: Bearer <API key>`. Create a free account, then issue a key on the [account page](https://eolmanager.it-navi.com/account/#mcp). OAuth is not supported.
 - **Tools**: `status_current`, `status_incidents` (up to 90 days), `status_list_services`
-- **Price**: free trial quota of 5 calls per day with an account. Pro and Team: no daily limit
+- **Price**: free trial quota of 5 calls per day with an account. No daily limit on SaaS障害速報 Pro and Team, EOLチェッカー PRO, or an organization contract
+- **MCP protocol versions**: 2025-06-18, 2025-03-26, 2024-11-05
 - **Language**: tool descriptions and most text values are in Japanese.
 - **Support**: open an issue or email contact@it-navi.com
